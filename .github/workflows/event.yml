@@ -1,11 +1,11 @@
-name: Events Demo 1
+name: Events Demo new
 on: 
   pull_request:
     types: [opened, edited]
   workflow_dispatch:
 jobs: 
   deploy: 
-    runs-on: ubuntu-test
+    runs-on: ubuntu-latest
     steps:
       - name: Output Event data
         run: echo "${{ toJSON(github.event)}}"
